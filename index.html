@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARMON — Defense Arsenal Showcase</title>
+  <meta name="description" content="Explore the world's most advanced defense systems — drones, missiles, fighter jets, tanks, guns, ammunition, naval vessels, and military vehicles. A comprehensive military equipment showcase.">
+  <meta name="keywords" content="defense, military, drones, UAV, missiles, fighter jets, tanks, guns, ammunition, naval, armored vehicles, weapons, arsenal">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+</head>
+<body>
+
+  <!-- Particle Background -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">⊕</span>
+        ARMON
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#categories">Categories</a>
+        <a href="#equipment">Arsenal</a>
+        <a href="#featured">Featured</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SECTION
+       ═══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        Global Defense Systems Database
+      </div>
+      <h1 class="hero-title">
+        THE WORLD'S<br>
+        <span class="highlight">DEFENSE ARSENAL</span>
+      </h1>
+      <p class="hero-subtitle">
+        Explore the most advanced military equipment from across the globe — from stealth drones 
+        and hypersonic missiles to next-generation fighter jets and main battle tanks.
+      </p>
+      <div class="hero-actions">
+        <a href="#equipment" class="btn btn-primary">Explore Arsenal ↓</a>
+        <a href="#categories" class="btn btn-outline">Browse Categories</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       STATS BAR
+       ═══════════════════════════════════════════ -->
+  <section class="stats-section" id="stats">
+    <div class="container">
+      <div class="stats-grid" id="stats-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CATEGORY SHOWCASE
+       ═══════════════════════════════════════════ -->
+  <section class="category-showcase" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title reveal">Equipment Categories</h2>
+        <p class="section-subtitle reveal">Browse defense systems by category — click to explore</p>
+      </div>
+      <div class="showcase-grid" id="showcase-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SEARCH & FILTER + EQUIPMENT GRID
+       ═══════════════════════════════════════════ -->
+  <section class="filter-section" id="equipment">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title reveal">Complete Arsenal</h2>
+        <p class="section-subtitle reveal">Search, filter, and explore every defense system in the database</p>
+      </div>
+      <div class="search-container reveal">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="search-input" placeholder="Search by name, type, country, or category..." autocomplete="off">
+      </div>
+      <div class="category-pills reveal" id="category-pills">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <section class="equipment-section">
+    <div class="container">
+      <div class="equipment-grid" id="equipment-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FEATURED SYSTEMS
+       ═══════════════════════════════════════════ -->
+  <section class="featured-section" id="featured">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title reveal">Featured Systems</h2>
+        <p class="section-subtitle reveal">Iconic defense systems that define modern military superiority</p>
+      </div>
+      <div class="featured-grid" id="featured-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       DEFENSE TIMELINE
+       ═══════════════════════════════════════════ -->
+  <section class="timeline-section" id="timeline">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title reveal">Evolution of Defense Technology</h2>
+        <p class="section-subtitle reveal">Key milestones in military technology from the jet age to the AI era</p>
+      </div>
+      <div class="timeline" id="timeline">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════ -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">⊕ ARMON</div>
+          <p>A comprehensive digital showcase of the world's most advanced defense equipment and military technology. Explore, learn, and understand the arsenal that defines modern global security.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="#" onclick="filterFromFooter('drones')">Drones & UAVs</a>
+          <a href="#" onclick="filterFromFooter('missiles')">Missiles</a>
+          <a href="#" onclick="filterFromFooter('jets')">Fighter Jets</a>
+          <a href="#" onclick="filterFromFooter('tanks')">Tanks</a>
+        </div>
+        <div class="footer-col">
+          <h4>More</h4>
+          <a href="#" onclick="filterFromFooter('guns')">Guns & Firearms</a>
+          <a href="#" onclick="filterFromFooter('ammunition')">Ammunition</a>
+          <a href="#" onclick="filterFromFooter('naval')">Naval Vessels</a>
+          <a href="#" onclick="filterFromFooter('vehicles')">Vehicles</a>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <a href="#hero">Home</a>
+          <a href="#categories">Categories</a>
+          <a href="#equipment">Arsenal</a>
+          <a href="#featured">Featured</a>
+          <a href="#timeline">Timeline</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 <span class="accent">ARMON</span> — Defense Arsenal Showcase. All rights reserved. For educational purposes only.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════
+       DETAIL MODAL
+       ═══════════════════════════════════════════ -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-image">
+        <img id="modal-image" src="" alt="">
+      </div>
+      <div class="modal-body">
+        <div class="modal-category" id="modal-category"></div>
+        <h2 class="modal-title" id="modal-title"></h2>
+        <div class="modal-type" id="modal-type"></div>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-specs-grid" id="modal-specs-grid"></div>
+        <div class="modal-origin" id="modal-origin"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    // Footer category navigation helper
+    function filterFromFooter(cat) {
+      activeCategory = cat;
+      document.querySelectorAll(".category-pill").forEach(b => {
+        b.classList.toggle("active", b.dataset.category === cat);
+      });
+      renderEquipmentCards();
+      document.getElementById("equipment").scrollIntoView({ behavior: "smooth" });
+    }
+  </script>
+</body>
+</html>
